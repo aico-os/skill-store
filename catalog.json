@@ -1,0 +1,223 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-03-23",
+  "store_name": "AI Company OS 技能商店",
+  "store_url": "https://github.com/xjwave/skill-store",
+  "description": "经过安全审核的高质量 Claude Code 技能集合",
+  "categories": [
+    {
+      "id": "dev",
+      "name": "开发工具",
+      "icon": "🔧"
+    },
+    {
+      "id": "data",
+      "name": "数据处理",
+      "icon": "📊"
+    },
+    {
+      "id": "productivity",
+      "name": "效率工具",
+      "icon": "⚡"
+    },
+    {
+      "id": "media",
+      "name": "内容与媒体",
+      "icon": "📝"
+    },
+    {
+      "id": "web",
+      "name": "网络工具",
+      "icon": "🌐"
+    },
+    {
+      "id": "system",
+      "name": "系统管理",
+      "icon": "🖥️"
+    }
+  ],
+  "skills": [
+    {
+      "id": "github-issues",
+      "name": "GitHub Issue 管理",
+      "description": "创建、查询、更新和关闭 GitHub Issues，支持标签管理和批量操作",
+      "category": "dev",
+      "version": "1.0.0",
+      "author": "skill-store",
+      "rating": 4.8,
+      "triggers": ["issue", "问题管理", "bug报告", "GitHub问题"],
+      "requires": ["gh"],
+      "reviewed": true,
+      "safe": true,
+      "path": "skills/github-issues"
+    },
+    {
+      "id": "github-pr",
+      "name": "GitHub PR 管理",
+      "description": "创建、审查和合并 Pull Requests，支持代码审查评论和状态检查",
+      "category": "dev",
+      "version": "1.0.0",
+      "author": "skill-store",
+      "rating": 4.7,
+      "triggers": ["PR", "pull request", "代码合并", "代码审查"],
+      "requires": ["gh"],
+      "reviewed": true,
+      "safe": true,
+      "path": "skills/github-pr"
+    },
+    {
+      "id": "code-review",
+      "name": "代码质量检查",
+      "description": "对代码文件进行静态分析，检查常见问题、代码风格、潜在bug和安全漏洞",
+      "category": "dev",
+      "version": "1.0.0",
+      "author": "skill-store",
+      "rating": 4.6,
+      "triggers": ["代码检查", "代码审查", "code review", "质量检查", "lint"],
+      "requires": [],
+      "reviewed": true,
+      "safe": true,
+      "path": "skills/code-review"
+    },
+    {
+      "id": "git-changelog",
+      "name": "Git 变更日志生成",
+      "description": "从 git 提交历史自动生成结构化的变更日志，支持按版本、日期、类型分组",
+      "category": "dev",
+      "version": "1.0.0",
+      "author": "skill-store",
+      "rating": 4.5,
+      "triggers": ["变更日志", "changelog", "版本记录", "发布说明"],
+      "requires": ["git"],
+      "reviewed": true,
+      "safe": true,
+      "path": "skills/git-changelog"
+    },
+    {
+      "id": "api-tester",
+      "name": "API 接口测试",
+      "description": "发送 HTTP 请求测试 API 接口，支持 GET/POST/PUT/DELETE，自动格式化响应",
+      "category": "dev",
+      "version": "1.0.0",
+      "author": "skill-store",
+      "rating": 4.4,
+      "triggers": ["API测试", "接口测试", "HTTP请求", "调接口"],
+      "requires": ["curl"],
+      "reviewed": true,
+      "safe": true,
+      "path": "skills/api-tester"
+    },
+    {
+      "id": "markdown-converter",
+      "name": "Markdown 格式转换",
+      "description": "在 Markdown、HTML、纯文本之间互相转换，支持表格、代码块等复杂格式",
+      "category": "data",
+      "version": "1.0.0",
+      "author": "skill-store",
+      "rating": 4.7,
+      "triggers": ["Markdown转换", "格式转换", "MD转HTML", "文档转换"],
+      "requires": [],
+      "reviewed": true,
+      "safe": true,
+      "path": "skills/markdown-converter"
+    },
+    {
+      "id": "csv-analyzer",
+      "name": "CSV 数据分析",
+      "description": "读取和分析 CSV 文件，生成统计摘要、数据透视、趋势分析和可视化建议",
+      "category": "data",
+      "version": "1.0.0",
+      "author": "skill-store",
+      "rating": 4.6,
+      "triggers": ["CSV分析", "数据分析", "表格分析", "统计"],
+      "requires": [],
+      "reviewed": true,
+      "safe": true,
+      "path": "skills/csv-analyzer"
+    },
+    {
+      "id": "json-formatter",
+      "name": "JSON 处理工具",
+      "description": "格式化、验证、查询和转换 JSON 数据，支持 JSONPath 查询和 schema 验证",
+      "category": "data",
+      "version": "1.0.0",
+      "author": "skill-store",
+      "rating": 4.5,
+      "triggers": ["JSON格式化", "JSON验证", "JSON查询", "JSON转换"],
+      "requires": [],
+      "reviewed": true,
+      "safe": true,
+      "path": "skills/json-formatter"
+    },
+    {
+      "id": "task-manager",
+      "name": "任务管理助手",
+      "description": "管理待办事项和任务列表，支持优先级、截止日期、标签分类和进度追踪",
+      "category": "productivity",
+      "version": "1.0.0",
+      "author": "skill-store",
+      "rating": 4.6,
+      "triggers": ["任务管理", "待办事项", "todo", "日程安排"],
+      "requires": [],
+      "reviewed": true,
+      "safe": true,
+      "path": "skills/task-manager"
+    },
+    {
+      "id": "file-organizer",
+      "name": "文件整理助手",
+      "description": "按规则整理文件目录，支持按日期、类型、大小分类，生成目录树报告",
+      "category": "productivity",
+      "version": "1.0.0",
+      "author": "skill-store",
+      "rating": 4.4,
+      "triggers": ["文件整理", "目录整理", "文件分类", "清理文件"],
+      "requires": [],
+      "reviewed": true,
+      "safe": true,
+      "path": "skills/file-organizer"
+    },
+    {
+      "id": "translator",
+      "name": "智能翻译",
+      "description": "中英日韩多语种互译，保留格式和代码块，支持术语表和风格定制",
+      "category": "media",
+      "version": "1.0.0",
+      "author": "skill-store",
+      "rating": 4.8,
+      "triggers": ["翻译", "translate", "中译英", "英译中"],
+      "requires": [],
+      "reviewed": true,
+      "safe": true,
+      "path": "skills/translator"
+    },
+    {
+      "id": "web-search",
+      "name": "Web 搜索聚合",
+      "description": "搜索网络信息并整理为结构化摘要，支持多源交叉验证和来源标注",
+      "category": "web",
+      "version": "1.0.0",
+      "author": "skill-store",
+      "rating": 4.5,
+      "triggers": ["搜索", "查找信息", "web search", "网上搜"],
+      "requires": [],
+      "reviewed": true,
+      "safe": true,
+      "path": "skills/web-search"
+    },
+    {
+      "id": "web-scraper",
+      "name": "网页内容提取",
+      "description": "从网页提取结构化数据，支持文章正文、表格、列表等内容的智能提取",
+      "category": "web",
+      "version": "1.0.0",
+      "author": "skill-store",
+      "rating": 4.3,
+      "triggers": ["抓取网页", "提取内容", "爬取", "网页提取"],
+      "requires": [],
+      "reviewed": true,
+      "safe": true,
+      "path": "skills/web-scraper"
+    }
+  ]
+}
